@@ -1,0 +1,5 @@
+export { ProductsCatalogCard } from "./products-catalog-card"
+export { ProductsDetail } from "./products-detail"
+export { ProductsForm } from "./products-form"
+export { ProductsRecord } from "./products-record"
+export { ProductsRecordSearch } from "./products-record-search"
